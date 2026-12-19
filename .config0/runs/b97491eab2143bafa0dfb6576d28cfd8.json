@@ -1,0 +1,7 @@
+{
+  "action": "apply",
+  "base_commit": "1d6be1d276a1fc46253d3b73862a4eefa2957260",
+  "pipeline": "gitops-hub",
+  "pipeline_run_id": "b97491eab2143bafa0dfb6576d28cfd8",
+  "pipeline_sha256": "32c62810ce643f4c0f3bc1514649c8b8981057b30ab06525647bad62629ea327"
+}
