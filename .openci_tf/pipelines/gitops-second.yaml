@@ -1,0 +1,4 @@
+steps:
+- folder: gitops-second-604227045267/604227045267/ap-northeast-1/gitops-second/vpc/vpc_simple/5f7525a8d8d1e5f6
+- folder: gitops-second-604227045267/604227045267/ap-northeast-1/gitops-second/vpc/sg_3tier/8777a29a34499472
+- folder: gitops-second-604227045267/604227045267/ap-northeast-1/gitops-second/bucket/buckets/c3d10aa1ba1dd8a7
