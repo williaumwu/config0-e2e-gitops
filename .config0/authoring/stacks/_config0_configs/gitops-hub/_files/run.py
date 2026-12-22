@@ -8,8 +8,8 @@ steps run from; replay refresh moves it to the branch's current commit.
 """
 
 REPOSITORY = "williaumwu/config0-e2e-gitops"
-DAY_ONE_CODE_COMMIT = "9578fe51ed49970a0ab438c9c1583e6cc0167768"
-REPLAY_COMMIT = "9578fe51ed49970a0ab438c9c1583e6cc0167768"
+DAY_ONE_CODE_COMMIT = "c9e933caa60df06291783ce6de726d4b4ad3490a"
+REPLAY_COMMIT = "c9e933caa60df06291783ce6de726d4b4ad3490a"
 STEPS = [
     {
         "depends_on": [],
