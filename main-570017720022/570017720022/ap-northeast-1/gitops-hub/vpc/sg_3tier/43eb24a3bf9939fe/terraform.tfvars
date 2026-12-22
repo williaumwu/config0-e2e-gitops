@@ -1,5 +1,5 @@
 vpc_name 	= "gitops-hub-vpc"
-vpc_id 	= "vpc-085413a77e81f47b8"
+vpc_id 	= "vpc-09e4157cb683fb324"
 aws_default_region 	= "ap-northeast-1"
 sg_name 	= "gitops-hub-vpc"
 cloud_tags 	= {"environment": "dev", "purpose": "gitops-e2e"}
