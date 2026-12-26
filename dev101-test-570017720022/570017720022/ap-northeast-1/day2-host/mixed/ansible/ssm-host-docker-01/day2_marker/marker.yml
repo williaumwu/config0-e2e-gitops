@@ -5,5 +5,5 @@
     - name: Write the day two marker
       ansible.builtin.copy:
         dest: /var/tmp/config0-day2-marker
-        content: "version-one\n"
+        content: "version-two\n"
         mode: "0600"
