@@ -9,7 +9,7 @@ steps run from; replay refresh moves it to the branch's current commit.
 
 REPOSITORY = "williaumwu/config0-e2e-gitops"
 DAY_ONE_CODE_COMMIT = "7f3cf1c88edab2c7596bc2e1e1494394a2fd2aa6"
-REPLAY_COMMIT = "7f3cf1c88edab2c7596bc2e1e1494394a2fd2aa6"
+REPLAY_COMMIT = "7e660318ae1fa4522de0fd7a7143ad2a46717c3e"
 STEPS = [
     {
         "depends_on": [],
@@ -22,7 +22,7 @@ STEPS = [
             "dev101-test-570017720022/570017720022/ap-northeast-1/day2-host/mixed/day2_group/5922b152e32d9ae9"
         ],
         "folder": "dev101-test-570017720022/570017720022/ap-northeast-1/day2-host/mixed/ansible/ssm-host-docker-01/day2_marker",
-        "folder_sha256": "902234fae034986f43528411865052841614e9601dd7b6110a0b5e679cc22dfe",
+        "folder_sha256": "6fcf6f32a322026b2114dfb105c2b6ca4a56aa89e9ff653712062871d4b2f1ad",
         "host_groups": [
             "github::::williaumwu:::config0_yamls_repos::day2_marker:1"
         ],
