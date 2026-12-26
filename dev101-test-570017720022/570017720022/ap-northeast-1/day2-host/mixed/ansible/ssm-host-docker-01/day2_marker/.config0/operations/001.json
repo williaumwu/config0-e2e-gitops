@@ -1,8 +1,0 @@
-{
-  "name": "mixed:williaumwu_hydk9n:2a1cb0e3",
-  "runtime_inputs": {
-    "ANS_VAR_exec_ymls": "marker.yml",
-    "METHOD": "create"
-  },
-  "secret_refs": {}
-}
