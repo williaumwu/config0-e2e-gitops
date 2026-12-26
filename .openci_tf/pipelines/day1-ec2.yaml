@@ -1,0 +1,4 @@
+steps:
+- parallel:
+  - folder: dev101-test-570017720022/570017720022/ap-northeast-1/day1-ec2/long_apply/day1_long_apply/881837e39e500e5d
+  - folder: dev101-test-570017720022/570017720022/ap-northeast-1/day1-ec2/server/day1_server/d4930a394c1ad61a
