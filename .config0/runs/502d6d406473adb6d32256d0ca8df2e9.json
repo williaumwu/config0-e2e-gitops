@@ -1,0 +1,7 @@
+{
+  "action": "apply",
+  "base_commit": "ad57c3bbb89c14280eb84dc152bc5b3ed8360872",
+  "pipeline": "day2-host",
+  "pipeline_run_id": "502d6d406473adb6d32256d0ca8df2e9",
+  "pipeline_sha256": "186601ebea142a8297ef08ed98d377cffa55df8cb85e700586d6d7b8aea6e279"
+}
